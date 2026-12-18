@@ -1,5 +1,5 @@
 {
-  "name": "playdeck-storefront",
+  "name": "gaming-store",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -7,3 +7,4 @@
   "dependencies": { "@vitejs/plugin-react": "latest", "vite": "latest", "react": "latest", "react-dom": "latest", "lucide-react": "latest" },
   "devDependencies": {}
 }
+
