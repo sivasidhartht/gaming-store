@@ -6,6 +6,8 @@ import Shop from './Components/Shop';
 import CartDrawer from './Components/CartDrawer';
 import Footer from './Components/Footer';
 import Toast from './Components/Toast';
+import OpeningAnimation from './Components/OpeningAnimation';
+import StorePages from './Components/StorePages';
 
 export default function App() {
   const [category, setCategory] = useState('Everything');
@@ -70,6 +72,7 @@ export default function App() {
 
   return (
     <main className="store-shell" id="top">
+      <OpeningAnimation />
       <div className="ambient ambient-one" />
       <div className="ambient ambient-two" />
       <div className="grain" />

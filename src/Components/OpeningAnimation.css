@@ -1,0 +1,73 @@
+.opening-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, #30215c, #090b18 70%);
+  animation: screenExit 0.5s ease 1.6s forwards;
+}
+
+.opening-content {
+  text-align: center;
+  color: white;
+  animation: appear 0.8s ease;
+}
+
+.opening-icon {
+  color: #c8fa73;
+  filter: drop-shadow(0 0 18px #c8fa73);
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+.opening-content h1 {
+  margin: 12px 0;
+  font-size: 42px;
+}
+
+.opening-content p {
+  color: #c8fa73;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+.opening-loader {
+  width: 160px;
+  height: 4px;
+  margin: 24px auto;
+  border-radius: 8px;
+  background: #ffffff25;
+  overflow: hidden;
+}
+
+.opening-loader::after {
+  content: '';
+  display: block;
+  height: 100%;
+  background: #c8fa73;
+  animation: progress 1.6s ease forwards;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes glow {
+  to { filter: drop-shadow(0 0 30px #a67cff); }
+}
+
+@keyframes progress {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes screenExit {
+  to { opacity: 0; visibility: hidden; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opening-screen {
+    display: none;
+  }
+}

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Gamepad2, Menu, Search, ShoppingBag, X, Zap } from 'lucide-react';
+import { UserRound } from 'lucide-react';
 
 export default function Header({ count, onNavigate, onOpenCart }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -32,6 +33,14 @@ export default function Header({ count, onNavigate, onOpenCart }) {
           ))}
         </nav>
         <div className="header-actions">
+          <a
+          href="#account"
+          className="icon-button"
+          title="My Account"
+          aria-label="My Account"
+>
+  <UserRound size={20} />
+</a>
           <button className="icon-button search-toggle" onClick={openSearch} aria-label="Search">
             <Search size={18} />
           </button>
